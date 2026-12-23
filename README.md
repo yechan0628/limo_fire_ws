@@ -1,3 +1,7 @@
+> **이 저장소는 팀 프로젝트 [juyoung020/limo_fire_ws](https://github.com/juyoung020/limo_fire_ws)의 포크입니다.**
+> 저(이예찬)는 **연기 모드**(라이다·카메라 없이 초음파·바퀴·IMU로 주행하며 사람과 불을 찾는 기능)를 주로 맡았습니다.
+> 제가 한 일은 **[PORTFOLIO.md](PORTFOLIO.md)** 에 정리했습니다.
+
 <div align="center">
 
 <h1>🔥 LIMO Pro 화재 대응 로봇</h1>
